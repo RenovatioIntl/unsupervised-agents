@@ -1,0 +1,10 @@
+# Core harness has NO dependencies (stdlib only) — runs the stub end to end.
+# Add per-framework deps only when you wire a real adapter, e.g.:
+# langgraph
+# langchain
+# openai-agents
+# crewai
+# llama-index
+# pyautogen
+# google-adk
+# pydantic-ai
